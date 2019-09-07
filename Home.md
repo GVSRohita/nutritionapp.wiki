@@ -62,13 +62,11 @@ The Implementation steps:
 
  <img width="1080" alt="speech" src="https://user-images.githubusercontent.com/22124420/64468870-36672000-d0ef-11e9-8356-3928a5613695.PNG">
 
-Output pages: 
+### Output pages: 
 
-Registration Page: 
+**Registration Page: **
 
-User registers by giving the required details and the details are stored in local storage 
-
- 
+User registers by giving the required details and the details are stored in local storage  
 
 Login Page: 
 
@@ -78,13 +76,13 @@ If the user is not valid then in error is popped as authentication failed in the
 
  
 
-Nutrition Report Page and Displaying details: 
+### Nutrition Report Page and Displaying details: 
 
-When the user logins the page is redirected to the nutrition page 
+1. When the user logins the page is redirected to the nutrition page 
 
-The details such as weight and calories once the user types the specified food item are displayed on the click of the button in the page 
+2. The details such as weight and calories once the user types the specified food item are displayed on the click of the button in the page 
 
-The text to speech API also works on the click of the button 
+3. The text to speech API also works on the click of the button 
 
  
 

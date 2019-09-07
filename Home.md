@@ -64,7 +64,7 @@ The Implementation steps:
 
 ### Output pages: 
 
-**Registration Page:**
+Registration Page:
 
 User registers by giving the required details and the details are stored in local storage  
 
@@ -93,7 +93,7 @@ Logout:
 
 Once the user gets the necessary details, the logout button helps the user to successfully logout from the page. 
 
-Topics learnt from the assignment: 
+### Topics learnt from the assignment: 
 
 Using HTML5, CSS, TypeScript and Bootstrap: 
 

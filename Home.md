@@ -64,7 +64,7 @@ The Implementation steps:
 
 ### Output pages: 
 
-**Registration Page: **
+**Registration Page:**
 
 User registers by giving the required details and the details are stored in local storage  
 

@@ -36,7 +36,7 @@ The Implementation steps:
 
 1. In order to develop the application, I have created the pages for the login, register and the nutrition components: 
 
-  
+  ![](file:///C:/Users/gvsrohita/ASE/ASE3-Screenshots/code%20screen%20shots/folders-in-index.PNG)
 
 2. For the routing we have used the router modules in the required pages 
 

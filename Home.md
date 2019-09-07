@@ -36,37 +36,31 @@ The Implementation steps:
 
 1. In order to develop the application, I have created the pages for the login, register and the nutrition components: 
 
-  ![](file:///C:/Users/gvsrohita/ASE/ASE3-Screenshots/code%20screen%20shots/folders-in-index.PNG)
+  <img width="1080" alt="folders-in-index" src="https://user-images.githubusercontent.com/22124420/64468859-294a3100-d0ef-11e9-9e74-8e563235e418.PNG">
 
 2. For the routing we have used the router modules in the required pages 
-
  
-
- 
-
- 
+<img width="1080" alt="routing-example-1" src="https://user-images.githubusercontent.com/22124420/64468864-2f401200-d0ef-11e9-93c3-c71537488401.PNG">
+<img width="1080" alt="routing-example-2" src="https://user-images.githubusercontent.com/22124420/64468867-31a26c00-d0ef-11e9-80c6-839c28ab567c.png">
+<img width="1080" alt="routing-example-3" src="https://user-images.githubusercontent.com/22124420/64468869-336c2f80-d0ef-11e9-99f0-09735d0b3637.PNG">
 
 3. For the local storage I have used the localStorageService in the persistence typescript file. 
 
- 
+<img width="1080" alt="local-storage" src="https://user-images.githubusercontent.com/22124420/64468862-2cddb800-d0ef-11e9-84c9-250265fbf63b.PNG"> 
 
 4. All the validations such as store on local storage, verify id, verify password, check logged in and logout are done in the persistence typescript file 
 
- 
-
- 
-
- 
-
- 
+<img width="1080" alt="validations" src="https://user-images.githubusercontent.com/22124420/64468871-38c97a00-d0ef-11e9-9d83-ff6ef9c020c0.PNG">
+<img width="1080" alt="validations-2" src="https://user-images.githubusercontent.com/22124420/64468874-3e26c480-d0ef-11e9-9a06-6561e1bd50db.PNG">
+<img width="1080" alt="validations-3" src="https://user-images.githubusercontent.com/22124420/64468875-3ff08800-d0ef-11e9-8960-e7101bff6a28.PNG">
 
 5. In the nutrition component I have added the service for the nutrition search  
 
- 
+ <img width="1080" alt="api" src="https://user-images.githubusercontent.com/22124420/64468877-4252e200-d0ef-11e9-8cf1-b3d51cb4741d.PNG">
 
-Also, I have done the same for the text to speech conversion api service. 
+6. Also, I have done the same for the text to speech conversion api service. 
 
- 
+ <img width="1080" alt="speech" src="https://user-images.githubusercontent.com/22124420/64468870-36672000-d0ef-11e9-8356-3928a5613695.PNG">
 
 Output pages: 
 

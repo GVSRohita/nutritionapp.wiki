@@ -104,8 +104,8 @@ Topics learnt from the assignment:
 
 Using HTML5, CSS, TypeScript and Bootstrap: 
 
-We have learned that the routing plays a major role in creating single page applications 
+1. We have learned that the routing plays a major role in creating single page applications 
 
-The local storage is too quick and very helpful in most of the applications 
+2. The local storage is too quick and very helpful in most of the applications 
 
-Getting the necessary details by using the API calls 
+3. Getting the necessary details by using the API calls 

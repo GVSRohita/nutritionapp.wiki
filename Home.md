@@ -1,5 +1,9 @@
 # Nutrition Application Documentation 
 
+### Student Name: Rohita Goparaju
+### Class id: 8 
+### Lab id : 6_1
+
 ## Agenda of the assignment:  
 
 The main motto of the assignment is to create a Single Page Application using Angular. In this assignment the routing into various tabs is accomplished without loading the whole page. Hence it improves the performance of the page. 

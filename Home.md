@@ -26,7 +26,7 @@ The main motto of the assignment is to create a Single Page Application using An
 
 ### Design and Implementation steps: 
 
-**In order to design the application these are the prerequisites that are to be followed: **
+**In order to design the application these are the prerequisites that are to be followed:**
 
 1. Ensure all the software such as WebStorm, Angular, NodeJS and Bootstrap available and handy 
 

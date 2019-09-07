@@ -68,24 +68,25 @@ The Implementation steps:
 
 User registers by giving the required details and the details are stored in local storage  
 
+<img width="1080" alt="registration" src="https://user-images.githubusercontent.com/22124420/64468971-7975c300-d0f0-11e9-8fe1-6a6b7a3a6c75.PNG">
+
 Login Page: 
 
 User enters the user id and password to login into the page and if the credentials are valid the user logs in to the page 
 
 If the user is not valid then in error is popped as authentication failed in the page 
 
+<img width="1080" alt="login" src="https://user-images.githubusercontent.com/22124420/64468969-7975c300-d0f0-11e9-990c-fbaf9de88c48.PNG">
  
+Nutrition Report Page and Displaying details: 
 
-### Nutrition Report Page and Displaying details: 
+When the user logins the page is redirected to the nutrition page 
 
-1. When the user logins the page is redirected to the nutrition page 
+The details such as weight and calories once the user types the specified food item are displayed on the click of the button in the page 
 
-2. The details such as weight and calories once the user types the specified food item are displayed on the click of the button in the page 
+The text to speech API also works on the click of the button 
 
-3. The text to speech API also works on the click of the button 
-
- 
-
+<img width="1080" alt="nutrition" src="https://user-images.githubusercontent.com/22124420/64468970-7975c300-d0f0-11e9-8577-0789758caf36.PNG">
  
 
 Logout: 

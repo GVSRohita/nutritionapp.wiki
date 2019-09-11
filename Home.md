@@ -1,7 +1,12 @@
 # Nutrition Application Documentation 
 
-### Student Name: Rohita Goparaju
+### Student Name 1: Rohita Goparaju
 ### Class id: 8 
+### Lab id : 6_1
+### Contribution: Coding, Video, wiki documentation
+
+### Student Name 2: Sahaja Adavelli
+### Class id: 1 
 ### Lab id : 6_1
 
 ## Agenda of the assignment:  

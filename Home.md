@@ -3,11 +3,12 @@
 ### Student Name 1: Rohita Goparaju
 ### Class id: 8 
 ### Lab id : 6_1
-### Contribution: Coding, Video, wiki documentation
+### Contribution: Coding, Video, wiki documentation and UI
 
 ### Student Name 2: Sahaja Adavelli
 ### Class id: 1 
 ### Lab id : 6_1
+### Contribution: testing and error handling
 
 ## Agenda of the assignment:  
 
